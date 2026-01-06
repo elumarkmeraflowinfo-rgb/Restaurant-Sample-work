@@ -1,0 +1,7 @@
+{
+  "name": "Yummy! Yummy! - African Fusion Restaurant",
+  "description": "A modern, high-converting restaurant website for Yummy! Yummy!, featuring African Fusion cuisine, online reservations, and a powerful admin dashboard.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
